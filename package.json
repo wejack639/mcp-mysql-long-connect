@@ -1,0 +1,43 @@
+{
+  "name": "mcp-mysql-long-connect",
+  "version": "1.0.0",
+  "description": "A long-lived Model Context Protocol (MCP) server for MySQL with connection keepalive",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "mcp-mysql-long-connect": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test index.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "mysql",
+    "model-context-protocol",
+    "ai",
+    "database",
+    "keepalive",
+    "long-lived",
+    "windsurf",
+    "cursor",
+    "claude"
+  ],
+  "author": "wejack639",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wejack639/mcp-mysql-long-connect"
+  },
+  "bugs": {
+    "url": "https://github.com/wejack639/mcp-mysql-long-connect/issues"
+  },
+  "homepage": "https://github.com/wejack639/mcp-mysql-long-connect#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "mysql2": "^3.6.0"
+  }
+}
